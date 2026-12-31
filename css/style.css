@@ -73,3 +73,21 @@ time { font-size: 13px; color: #516273; }
 .actions button { padding: 7px 11px; font-size: 13px; }
 .delete { color: #a12929; border-color: #ebc2c2; }
 footer { text-align: center; padding: 3px 16px 20px; color: #617285; font-size: 13px; }
+
+/* Tablet and mobile layout */
+@media (max-width: 850px) {
+  .task-form { grid-template-columns: 1fr 1fr; }
+  .task { grid-template-columns: minmax(150px, 1fr) 85px 100px 132px; }
+}
+@media (max-width: 600px) {
+  .page-header { padding: 20px 12px; }
+  h1 { font-size: 26px; }
+  .page-header p { font-size: 14px; }
+  main { margin: 14px auto; padding: 0 12px; }
+  .panel { padding: 14px; margin-bottom: 12px; }
+  .task-form { grid-template-columns: 1fr; gap: 10px; }
+  .primary { width: 100%; }
+  .task { grid-template-columns: 1fr 1fr; gap: 6px; padding: 10px 0; }
+  .task-name { grid-column: 1 / -1; }
+  .actions { grid-column: 1 / -1; justify-content: flex-start; }
+}

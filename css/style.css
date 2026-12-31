@@ -1,0 +1,75 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #233344;
+  background: #eff3f7;
+}
+.page-header {
+  text-align: center;
+  background: #244c73;
+  color: white;
+  padding: 26px 16px;
+}
+h1 { margin: 0 0 8px; font-size: 32px; }
+.page-header p { margin: 0; color: #dce9f4; }
+main { max-width: 1040px; margin: 24px auto; padding: 0 18px; }
+.panel {
+  background: white;
+  border: 1px solid #dce4eb;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 18px;
+}
+h2 { margin: 0 0 16px; font-size: 20px; }
+.task-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: end;
+}
+label { font-size: 14px; font-weight: bold; }
+input, select, button { font: inherit; }
+.task-form input, .task-form select {
+  display: block;
+  width: 100%;
+  height: 42px;
+  margin-top: 6px;
+  border: 1px solid #bfcad5;
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: white;
+  color: #233344;
+}
+button {
+  border: 1px solid #c6d2dc;
+  border-radius: 6px;
+  padding: 8px 13px;
+  background: white;
+  color: #244c73;
+  cursor: pointer;
+}
+.primary, .active-filter { background: #244c73; color: white; }
+.primary { height: 42px; font-weight: bold; }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.task-list { margin: 0; padding: 0; list-style: none; }
+.task {
+  display: grid;
+  grid-template-columns: minmax(180px, 1fr) 90px 115px 150px;
+  gap: 10px;
+  align-items: center;
+  padding: 14px 0;
+  border-top: 1px solid #e1e7ed;
+}
+.task-name { display: flex; gap: 8px; align-items: center; font-size: 15px; }
+.task-name input { width: 17px; height: 17px; accent-color: #244c73; }
+.priority { justify-self: start; padding: 5px 10px; border-radius: 12px; font-size: 12px; font-weight: bold; }
+.low { background: #dff5e6; color: #21633b; }
+.medium { background: #fff0c5; color: #765300; }
+.high { background: #ffe0e0; color: #a12929; }
+.completed .task-name span { text-decoration: line-through; color: #6b7786; }
+time { font-size: 13px; color: #516273; }
+.actions { display: flex; gap: 6px; justify-content: flex-end; }
+.actions button { padding: 7px 11px; font-size: 13px; }
+.delete { color: #a12929; border-color: #ebc2c2; }
+footer { text-align: center; padding: 3px 16px 20px; color: #617285; font-size: 13px; }
